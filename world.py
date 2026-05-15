@@ -1,0 +1,1 @@
+print("Welcomne new tech world from python")
